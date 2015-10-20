@@ -24,7 +24,7 @@ PC:
 * E: Dash
 * R: "Oh Shit" Button
 
-## location, location, location
+## Location, Location, Location
 Factions need to gather resources from somewhere. They need strongholds and roads.
 
 Players need places of power to craft mighty arms at.
