@@ -6,4 +6,4 @@ Delete remote branch: _git push origin --delete <branchName>_
 ## Unreal Engine
 
 ## Python
-Python Eggs: _easy_install somepackage.egg_
+Python Eggs: Run _easy_install somepackage.egg_ in windows powershell
