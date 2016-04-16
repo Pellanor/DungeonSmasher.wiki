@@ -8,6 +8,8 @@ If you want access to a UProperty in blueprints be sure to set it as BlueprintRe
 
 TSubclassOf<V> Only works for classes, not references to an instance of the class.
 
+When making a projectile, the collision sphere needs to be the root component for collisions to be detected properly.
+
 **=== Critical error: === Assertion failed: InterfaceGeneratedBodyLine > 0** - This occurs when you're missing GENERATED_UINTERFACE_BODY() in your UInterface. I ran into this because I was using UInterface in combination with GENERATED_IINTERFACE_BODY() when I should have been using IInterface.
 
 ## Python
